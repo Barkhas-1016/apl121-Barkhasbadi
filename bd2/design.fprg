@@ -1,0 +1,64 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value="CoffeeShopPOS"/>
+        <attribute name="authors" value="Barhasbadi"/>
+        <attribute name="about" value="APL121 BD2 - Coffee Shop POS Main Menu and Bubble Sort"/>
+        <attribute name="saved" value="2026-12-08 12:55:00 AM"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n, choice, i" type="Integer" array="False" size=""/>
+            <assign variable="n" expression="5"/>
+            <declare name="sold" type="Integer" array="True" size="5"/>
+            <assign variable="sold[0]" expression="24"/>
+            <assign variable="sold[1]" expression="35"/>
+            <assign variable="sold[2]" expression="19"/>
+            <assign variable="sold[3]" expression="28"/>
+            <assign variable="sold[4]" expression="15"/>
+            <do expression="choice != 0">
+                <output expression="&quot;1. Jagsaalt | 2. Erembeleh | 0. Garah&quot;" newline="True"/>
+                <input variable="choice"/>
+                <if expression="choice == 1">
+                    <then>
+                        <for variable="i" start="0" end="n - 1" direction="inc" step="1">
+                            <output expression="sold[i]" newline="True"/>
+                        </for>
+                    </then>
+                    <else>
+                        <if expression="choice == 2">
+                            <then>
+                                <call expression="SortSold(sold, n)"/>
+                                <output expression="&quot;Eremblegdlee!&quot;" newline="True"/>
+                            </then>
+                            <else/>
+                        </if>
+                    </else>
+                </if>
+            </do>
+            <output expression="&quot;Hadgalaad garlaa&quot;" newline="True"/>
+        </body>
+    </function>
+    <function name="SortSold" type="None" variable="">
+        <parameters>
+            <parameter name="arr" type="Integer" array="True"/>
+            <parameter name="n" type="Integer" array="False"/>
+        </parameters>
+        <body>
+            <declare name="i, j, temp" type="Integer" array="False" size=""/>
+            <for variable="i" start="0" end="n - 2" direction="inc" step="1">
+                <for variable="j" start="0" end="n - i - 2" direction="inc" step="1">
+                    <if expression="arr[j] &lt; arr[j + 1]">
+                        <then>
+                            <assign variable="temp" expression="arr[j]"/>
+                            <assign variable="arr[j]" expression="arr[j + 1]"/>
+                            <assign variable="arr[j + 1]" expression="temp"/>
+                        </then>
+                        <else/>
+                    </if>
+                </for>
+            </for>
+        </body>
+    </function>
+</flowgorithm>

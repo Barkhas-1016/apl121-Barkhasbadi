@@ -1,0 +1,5 @@
+101|Americano|Kofe|6500.00|24
+102|Latte|Kofe|7500.00|35
+103|Cappuccino|Kofe|7500.00|19
+104|Matcha Latte|Undaa|8500.00|28
+105|Cheesecake|Amttan|9000.00|15
